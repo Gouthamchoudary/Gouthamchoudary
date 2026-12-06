@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 28" width="1200" height="28" role="presentation"><defs><linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#5eead4" stop-opacity="0"/><stop offset=".5" stop-color="#5eead4" stop-opacity=".45"/><stop offset="1" stop-color="#818cf8" stop-opacity="0"/></linearGradient><linearGradient id="p" x1="0" x2="1"><stop offset="0" stop-color="#99f6e4" stop-opacity="0"/><stop offset=".5" stop-color="#ccfbf1"/><stop offset="1" stop-color="#99f6e4" stop-opacity="0"/></linearGradient><style>
+@keyframes run{from{transform:translateX(-260px)}to{transform:translateX(1200px)}}
+.run{animation:run 5.5s cubic-bezier(.4,0,.2,1) infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.spin{transform-origin:600px 14px;animation:spin 12s linear infinite}
+</style></defs><rect x="60" y="13" width="1080" height="1.4" fill="url(#l)"/><rect class="run" x="0" y="12.5" width="260" height="2.4" rx="1.2" fill="url(#p)"/><g class="spin"><rect x="594" y="8" width="12" height="12" fill="#0a0e17" stroke="#5eead4" stroke-opacity=".8" stroke-width="1.2" transform="rotate(45 600 14)"/></g><circle cx="600" cy="14" r="2.2" fill="#5eead4"/></svg>
